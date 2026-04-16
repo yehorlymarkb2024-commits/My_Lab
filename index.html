@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Lymar Yehor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button id="theme-toggle" class="theme-btn">🌙 Темна тема</button>
+
+    <header id="main-header">
+        <h1>РЕЗЮМЕ (CV)</h1>
+        <div class="contact-info">
+            <p><strong>ПІБ:</strong> Лимар Єгор Вячеславович</p>
+            <p><strong>Вік:</strong> 19 років</p>
+            <p><strong>Пошта:</strong> lymaryehor2006@gmail.com</p>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Про мене</h2>
+            <p>Цілеспрямований початківець у сфері кібербезпеки та розробки ПЗ. Володію Python, C#, C++, основами веб-розробки та MySQL. Відрізняюсь аналітичним мисленням, високою самодисципліною (завдяки заняттям карате) та вираженими лідерськими якостями.</p>
+        </section>
+
+        <section>
+            <h2>Освіта</h2>
+            <ul>
+                <li><strong>2013-2017</strong>: Середня загальноосвітня школа №284, м.Київ, Україна</li>
+                <li><strong>2017-2020</strong>: Загальноосвітня школа №142 "Веселін Ханчев", м.Софія, Болгарія</li>
+                <li><strong>2020-2022</strong>: Національна Природничо-Математична Гімназія "академік Любомір Чакалов", м.Софія, Болгарія</li>
+                <li><strong>2022-2024</strong>: Науковий ліцей №208, м.Київ, Україна</li>
+                <li><strong>з 2024 року</strong>: Національний Університет "Львівська Політехніка", м.Львів, Україна</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Навички</h2>
+            <ul class="skills-grid">
+                <li>
+                    <strong>Професійні навички (Hard Skills):</strong>
+                    <ul>
+                        <li>Розуміння базових принципів захисту інформаційних систем, мережевої безпеки та аналізу вразливостей;</li>
+                        <li>Написання коду та вирішення алгоритмічних задач мовами Python, C# та C++;</li>
+                        <li>Створення адаптивної та семантичної розмітки веб-сторінок за допомогою HTML;</li>
+                        <li>Проєктування, управління та написання запитів для реляційних баз даних за допомогою MySQL.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Особисті навички (Soft Skills):</strong>
+                    <ul>
+                        <li>Здатність брати на себе відповідальність, проявляти ініціативу та ефективно координувати дії в команді;</li>
+                        <li>Вміння швидко аналізувати проблеми, знаходити логічні взаємозв'язки та пропонувати оптимальні технічні рішення;</li>
+                        <li>Здатність зберігати концентрацію над складними задачами та доводити розпочате до кінця.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Мови</h2>
+            <ul>
+                <li><em>Українська; Англійська; Болгарська</em></li>
+            </ul>
+        </section>
+    </main>
+
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Зворотній зв'язок</h2>
+            <p>Залиште свої контакти для зв'язку.</p>
+
+            <form action="https://formspree.io/f/mjgpejqg" method="POST">
+                <div class="form-group">
+                    <label for="name">Ім'я:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Номер телефону:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Відправити</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
